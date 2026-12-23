@@ -26,7 +26,8 @@ export const config = {
 
     capabilities: [{
         platformName: 'iOS',
-        'appium:app': 'storage:filename=Features.ipa',
+        browserName: 'Safari',
+        //'appium:app': 'storage:filename=Features.ipa',
         'appium:deviceName': 'iPhone.*',
         'appium:automationName': 'XCUITest',
         'sauce:options': {
